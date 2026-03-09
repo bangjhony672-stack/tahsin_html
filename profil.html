@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e9966",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#181b17",
+                        "accent-gold": "#d4af37",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <title>Profil - RTSQ - Rumah Tahsin Salman Qurani</title>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-20 items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+                    <span class="material-symbols-outlined text-2xl">mosque</span>
+                </div>
+                <span class="text-xl font-bold tracking-tight text-primary">RTSQ - Rumah Tahsin Salman Qurani</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="program.html">Program</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="kurikulum.html">Kurikulum</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="berita.html">Berita</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="profil.html">Profil</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button onclick="window.location.href='pendaftaran.html'" class="hidden sm:flex items-center justify-center rounded-lg bg-primary px-6 py-2.5 text-sm font-bold text-white hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                    Daftar Sekarang
+                </button>
+                <button class="md:hidden text-slate-900 dark:text-slate-100">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-32">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl font-black leading-[1.1] tracking-tight text-slate-900 dark:text-slate-100 sm:text-5xl lg:text-6xl">
+                    Profil <span class="text-primary">RTSQ</span>
+                </h1>
+                <p class="mt-4 text-lg leading-relaxed text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                    Rumah Tahsin Salman Qurani - Lembaga pendidikan Islam modern yang berkomitmen membentuk generasi Qur'ani unggul dan berkarakter.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visi Misi Section -->
+    <section class="py-24 bg-white dark:bg-background-dark/50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">Visi & Misi</h2>
+                <p class="mt-4 text-slate-600 dark:text-slate-400">Landasan utama dalam perjalanan pendidikan kami.</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <div class="rounded-2xl bg-primary/5 p-8">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center">
+                                <span class="material-symbols-outlined">visibility</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">Visi</h3>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Mewujudkan lembaga pendidikan Islam yang unggul dalam IPTEK (Ilmu Pengetahuan dan Teknologi) dan IMTAK (Iman, Taqwa, dan Akhlaqul Karimah) untuk melahirkan generasi pemimpin masa depan yang berakhlakul karimah, berwawasan global, dan mampu berkontribusi bagi kemajuan bangsa dan umat.
+                        </p>
+                    </div>
+                    <div class="rounded-2xl bg-primary/5 p-8">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center">
+                                <span class="material-symbols-outlined">target</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">Misi</h3>
+                        </div>
+                        <ul class="space-y-3 text-slate-600 dark:text-slate-400">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+                                Menyelenggarakan pendidikan formal yang integratif antara kurikulum nasional dan nilai-nilai keislaman.
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+                                Mengembangkan potensi bakat dan minat santri melalui program ekstrakurikuler yang beragam.
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+                                Membangun lingkungan pendidikan yang islami, aman, dan kondusif untuk pembelajaran.
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+                                Menjalin kemitraan dengan stakeholders untuk mendukung pengembangan pendidikan.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl">
+                        <div class="h-full w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEzRpR-mIlt3mcqoh2fgfBgW-ZtMqGJZchwZkViNI1aMOO5u20-6xRTGWBDQGoFPURrTOVJGj9TlHjjLOXUKFBFsBHJF9PjIeAdgmuBL_Gm8k7KYNH7jUL9QS7JvAqE57flSrNGh-VPrB6B7lhOjEU8UE3n7_1cBh_RsXIAIGepPvZFAkcTPgV5OsbPKmiN9WBDQqxDc-BkeFe9MgP2Aj1ExPlNnowSVIEvx-SPy3DLhyEwMRr-iVGYffIW7uRMkMzrv3z4zxOfD0");'></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sejarah Section -->
+    <section class="py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl mb-6">Sejarah RTSQ</h2>
+                    <div class="space-y-4 text-slate-600 dark:text-slate-400">
+                        <p>
+                            RTSQ - Rumah Tahsin Salman Qurani didirikan pada tahun 2010 oleh KH. Ahmad Dahlan dengan visi membentuk generasi muda Muslim yang tidak hanya cerdas secara akademik, tetapi juga kuat dalam iman dan akhlak.
+                        </p>
+                        <p>
+                            Bermula dari sebuah mushola kecil di kampung, RTSQ kini telah berkembang menjadi lembaga pendidikan Islam modern yang terakreditasi A dengan fasilitas lengkap dan kurikulum terintegrasi.
+                        </p>
+                        <p>
+                            Dalam perjalanannya, RTSQ telah melahirkan ribuan alumni yang tersebar di berbagai bidang, mulai dari akademisi, profesional, hingga pemimpin masyarakat yang berkontribusi positif bagi bangsa.
+                        </p>
+                    </div>
+                    <div class="mt-8">
+                        <button onclick="window.location.href='program.html'" class="flex items-center justify-center rounded-xl bg-primary px-8 py-3 text-base font-bold text-white hover:shadow-xl transition-all">
+                            Lihat Program Kami
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
+                        <div class="h-full w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAhAbOg7E2iWi9wdiAiqw-LBC806uZyPOHHvp6f-uqy4I-kI1jqZxvfGsoKYygerZNpyoujA4b6LoWUnvMjA86gpM-nJ8VFVLp2ShAVz8EGgJKgPgOQww7BR9Eqe06HaAtJzJM6OUHdvNYJvU7g6kfCxA3A72TOK1MSNtW2SDMlgcz9izW-fYm91Hn6mWAc92Zy_VcXepOB-Sz80AtnXOwHbS7u2QxyF-inmwAw7Nvi5FxcgD4yArHf2SurObgsj4iF2ekZRnbwkOo");'></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prestasi Section -->
+    <section class="py-24 bg-primary/5">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">Prestasi & Penghargaan</h2>
+                <p class="mt-4 text-slate-600 dark:text-slate-400">Pencapaian yang membanggakan dalam perjalanan RTSQ.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="h-16 w-16 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center text-2xl">
+                        <span class="material-symbols-outlined">school</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Akreditasi A</h3>
+                    <p class="text-slate-600 dark:text-slate-400">Standar Nasional Pendidikan untuk semua jenjang.</p>
+                </div>
+                <div class="text-center">
+                    <div class="h-16 w-16 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center text-2xl">
+                        <span class="material-symbols-outlined">trophy</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Juara Nasional</h3>
+                    <p class="text-slate-600 dark:text-slate-400">Berbagai kompetisi akademik dan tahfidz Al-Qur'an.</p>
+                </div>
+                <div class="text-center">
+                    <div class="h-16 w-16 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center text-2xl">
+                        <span class="material-symbols-outlined">groups</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">5000+ Alumni</h3>
+                    <p class="text-slate-600 dark:text-slate-400"> tersebar di berbagai profesi dan bidang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 bg-primary text-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-4">Bergabunglah dengan Kami</h2>
+            <p class="text-lg mb-8 opacity-90">Mulai perjalanan pendidikan anak Anda di RTSQ hari ini.</p>
+            <button onclick="window.location.href='pendaftaran.html'" class="inline-flex items-center justify-center rounded-xl bg-white text-primary px-8 py-3 text-lg font-bold hover:bg-gray-100 transition-all">
+                Daftar Sekarang
+            </button>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-900 text-white py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+                        <span class="material-symbols-outlined text-2xl">mosque</span>
+                    </div>
+                    <span class="text-xl font-bold">RTSQ</span>
+                </div>
+                <p class="text-slate-400">Membentuk generasi Qur'ani yang unggul dan berkarakter.</p>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Program</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li><a href="program.html" class="hover:text-white transition-colors">SD Islam</a></li>
+                    <li><a href="program.html" class="hover:text-white transition-colors">SMP Islam</a></li>
+                    <li><a href="program.html" class="hover:text-white transition-colors">SMA Islam</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Informasi</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li><a href="kurikulum.html" class="hover:text-white transition-colors">Kurikulum</a></li>
+                    <li><a href="berita.html" class="hover:text-white transition-colors">Berita</a></li>
+                    <li><a href="profil.html" class="hover:text-white transition-colors">Profil</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Kontak</h3>
+                <p class="text-slate-400 mb-2">Jl. Pendidikan No. 123</p>
+                <p class="text-slate-400 mb-2">Jakarta, Indonesia</p>
+                <p class="text-slate-400">info@rtsq.sch.id</p>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 mt-8 pt-8 text-center text-slate-400">
+            <p>&copy; 2024 RTSQ - Rumah Tahsin Salman Qurani. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

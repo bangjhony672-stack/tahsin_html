@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e9966",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#181b17",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .form-select-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236e9966' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen flex-col">
+<!-- Header / TopNavBar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 backdrop-blur-md dark:bg-background-dark/80">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">mosque</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-primary">RTSQ - Rumah Tahsin Salman Qurani</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="program.html">Program</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="kurikulum.html">Kurikulum</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="berita.html">Berita</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="profil.html">Profil</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex h-10 items-center justify-center rounded-lg border border-primary px-6 text-sm font-bold text-primary hover:bg-primary/5 transition-all">
+                        Login
+                    </button>
+<div class="h-10 w-10 overflow-hidden rounded-full border-2 border-primary/20 bg-primary/10">
+<img alt="User Profile" class="h-full w-full object-cover" data-alt="User profile avatar placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA-8_wUhFEQYK0g2qmp19Fi95r1t7DMN0fgOAQ3sqwCLr7f-WVS_ALCDHSQS8ajof2FfIm3Ulj6Hoyp8JtxjICuTmUDeoJt_w6Cq3dWcQ4H_R9t8jm-NEBFyeBH9iC7ZQ-OHEbA5tPOJbqbnRydoW8NwEwfglIdqDHGPvEZie21GaOOOEjN_oIjvj8WCC_dslka-aAUUrRCWp7C3r4U0e21MCXZRARiBdWKgpdPlNOeWhdm6Nlv4dFzYQNoux6Mil5o6bzORe5-74"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow py-12 px-4 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-3xl">
+<!-- Registration Header -->
+<div class="mb-10 text-center">
+<h1 class="text-4xl font-black tracking-tight text-slate-900 dark:text-white sm:text-5xl">Registrasi</h1>
+<p class="mt-4 text-lg text-slate-600 dark:text-slate-400">Penerimaan Santri Baru (PSB) - Silakan isi formulir di bawah ini dengan lengkap.</p>
+</div>
+<!-- Registration Form -->
+<form class="space-y-8 rounded-2xl bg-white p-8 shadow-xl shadow-primary/5 dark:bg-slate-900 dark:border dark:border-white/5">
+<!-- Section: Informasi Sekolah -->
+<div class="space-y-6">
+<div class="flex items-center gap-2 border-b border-primary/10 pb-2">
+<span class="material-symbols-outlined text-primary">school</span>
+<h3 class="text-lg font-bold">Informasi Institusi</h3>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Nama Sekolah</label>
+<select class="form-select-icon h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800">
+<option value="">Pilih Sekolah</option>
+<option value="pesantren_utama">Pesantren Baitussalam Utama</option>
+<option value="pesantren_cabang">Pesantren Baitussalam Cabang</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Lembaga</label>
+<select class="form-select-icon h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800">
+<option value="">Pilih Lembaga</option>
+<option value="madrasah">Madrasah Aliyah</option>
+<option value="smp">SMP IT</option>
+<option value="tahfidz">Tahfidz Quran</option>
+</select>
+</div>
+<div class="flex flex-col gap-2 sm:col-span-2">
+<label class="text-sm font-semibold">Tingkatan</label>
+<select class="form-select-icon h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800">
+<option value="">Pilih Tingkatan</option>
+<option value="regular">Reguler</option>
+<option value="intensive">Intensif</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Section: Data Diri -->
+<div class="space-y-6">
+<div class="flex items-center gap-2 border-b border-primary/10 pb-2">
+<span class="material-symbols-outlined text-primary">person</span>
+<h3 class="text-lg font-bold">Data Calon Santri</h3>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Nama Calon Santri (Sesuai Akta Kelahiran)</label>
+<input class="h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="Masukkan nama lengkap" type="text"/>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Jenis Kelamin</label>
+<select class="form-select-icon h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800">
+<option value="">Pilih Jenis Kelamin</option>
+<option value="L">Laki-laki</option>
+<option value="P">Perempuan</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Email Aktif</label>
+<input class="h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="contoh@email.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Telepon Aktif / WhatsApp</label>
+<input class="h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="08xxxxxxxxxx" type="tel"/>
+<p class="text-xs text-slate-500 italic">Pastikan nomor terhubung dengan WhatsApp</p>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">No Telepon Ibu</label>
+<input class="h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="08xxxxxxxxxx" type="tel"/>
+<p class="text-xs text-slate-500 italic">Gunakan nomor aktif untuk koordinasi</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Akun -->
+<div class="space-y-6">
+<div class="flex items-center gap-2 border-b border-primary/10 pb-2">
+<span class="material-symbols-outlined text-primary">lock</span>
+<h3 class="text-lg font-bold">Informasi Akun</h3>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Username</label>
+<input class="h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="Buat username unik" type="text"/>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Password</label>
+<input class="h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="••••••••" type="password"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold">Konfirmasi Password</label>
+<input class="h-12 w-full rounded-lg border-slate-200 bg-slate-50 px-4 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-6">
+<button class="w-full h-14 rounded-xl bg-primary text-white font-bold text-lg hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all active:scale-[0.98]" type="submit">
+                            Daftar Sekarang
+                        </button>
+</div>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 pt-16 pb-8 text-slate-300">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">mosque</span>
+</div>
+<h2 class="text-xl font-bold text-white">Baitussalam</h2>
+</div>
+<p class="text-sm leading-relaxed">
+                            Membentuk generasi Qur'ani yang berakhlak mulia dan unggul dalam prestasi. Bergabunglah bersama kami untuk masa depan yang lebih berkah.
+                        </p>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-white">Tautan Cepat</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Program Pendidikan</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Pendaftaran Online</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Berita Terkini</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Galeri Kegiatan</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-white">Hubungi Kami</h4>
+<ul class="space-y-4 text-sm">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+                                Jl. Pendidikan No. 123, Indonesia
+                            </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">phone</span>
+                                +62 812 3456 7890
+                            </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">mail</span>
+                                info@baitussalam.sch.id
+                            </li>
+</ul>
+</div>
+</div>
+<div class="mt-16 border-t border-slate-800 pt-8 text-center text-xs">
+<p>© 2024 Baitussalam Islamic Center. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

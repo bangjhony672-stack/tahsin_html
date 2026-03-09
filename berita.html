@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e9966",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#181b17",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<title>Berita &amp; Artikel - Baitussalam</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">mosque</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-primary">RTSQ - Rumah Tahsin Salman Qurani</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="program.html">Program</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="kurikulum.html">Kurikulum</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="berita.html">Berita</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="profil.html">Profil</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:block">
+<label class="relative block">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
+<span class="material-symbols-outlined text-sm">search</span>
+</span>
+<input class="w-64 rounded-lg border-none bg-primary/5 py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/50" placeholder="Cari..." type="text"/>
+</label>
+</div>
+<div class="h-10 w-10 rounded-full bg-primary/20 bg-cover bg-center" data-alt="User profile avatar placeholder" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC6hQTcL1CW_tZGQiZ8Hh9jtj3ieNxGEnfvew4Kpb3-TCrc98Ior0G2FUxCZv_LAtrOWCe3TXpDxZt_Vsu1dev7HDWLt5Hf-knfGhBBw7xxqWGSswVszYE8PHGvUCN2tnYSkN2PqQg4ODS1CIWjaMaeVocT-yzeZARtUxlyPAW0AC6g6qwR1ttOFvTligituGkM817te1JG0VikuuZgD4pvlU-egIrlvCCYDv4qVmJe_Ioo2gwHp2Ooz5P2PCEPSSFkuwWS7X3qdEM')"></div>
+</div>
+</div>
+</header>
+<main class="mx-auto w-full max-w-7xl flex-1 px-6 py-12">
+<!-- Hero Section -->
+<div class="mb-12">
+<h1 class="text-4xl md:text-5xl font-black tracking-tight text-slate-900 dark:text-slate-100">Berita &amp; Artikel</h1>
+<p class="mt-4 text-lg text-slate-600 dark:text-slate-400 max-w-2xl">
+                    Temukan update terbaru seputar kegiatan santri, prestasi sekolah, dan informasi kurikulum di Baitussalam.
+                </p>
+</div>
+<!-- Search and Filter Bar -->
+<div class="mb-10 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+<div class="w-full lg:max-w-md">
+<div class="relative flex h-12 w-full items-stretch rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-200 dark:border-slate-700">
+<div class="flex items-center justify-center pl-4 text-slate-400">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full border-none bg-transparent px-4 text-base focus:ring-0 placeholder:text-slate-400" placeholder="Cari judul berita atau artikel..." type="text"/>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="rounded-full bg-primary px-6 py-2 text-sm font-semibold text-white transition-all hover:bg-primary/90">Semua</button>
+<button class="rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-6 py-2 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-primary/10 hover:border-primary/30 transition-all">Kegiatan</button>
+<button class="rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-6 py-2 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-primary/10 hover:border-primary/30 transition-all">Prestasi</button>
+<button class="rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-6 py-2 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-primary/10 hover:border-primary/30 transition-all">Kurikulum</button>
+<button class="rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-6 py-2 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-primary/10 hover:border-primary/30 transition-all">Opini</button>
+</div>
+</div>
+<!-- News Grid -->
+<div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+<!-- Article 1 -->
+<article class="group flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-shadow">
+<div class="aspect-video w-full overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Students participating in a food distribution program" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJxwEZbYEXyyF9vcoAjcdxVrO5SW_yjU8XziFlM0R1CBqTES9CpW1dO6sRLpHZ0BWq7B81rIkF5oV20x_5AyM8CtV5HKcahm1-0Y_d7VcnxiIlouk2onJG7QJ4EaWh_KIwzqKj1-JQGtVMOC4YOR6etePnZDkoDWInHuIYWnu5RUm1nFYVaSf4n1sgOOSk6avTeSPHTfInG2uPS3gNR12BV72T0MZjv1yrz5OjwwzbRfZYLGaVSd1TYDbj-iuFFMI1tqZAfyAlQfY"/>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+<span>Kegiatan</span>
+<span class="h-1 w-1 rounded-full bg-slate-300"></span>
+<span class="text-slate-500">12 Mei 2024</span>
+</div>
+<h3 class="mb-3 text-xl font-bold leading-snug group-hover:text-primary transition-colors">Penyaluran Bantuan Sembako Ramadhan</h3>
+<p class="mb-6 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                            Baitussalam kembali menyalurkan bantuan paket sembako kepada masyarakat di sekitar lingkungan sekolah sebagai bagian dari program Ramadhan Berbagi tahun ini.
+                        </p>
+<a class="mt-auto flex items-center gap-2 text-sm font-bold text-primary" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 2 -->
+<article class="group flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-shadow">
+<div class="aspect-video w-full overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Student receiving a gold medal award" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoiRz-GpW3g1umz33r5RYvvrT43pT2HGpJ-ZF4PwTBMo0_qAcUS12Kx9nxWr1vs5PNJqnarWklaAfbWaoGAy6knoW35AHdzZaBSpoICclI_-FXQi5l5AeI5A6O6FYKx-94i0DjTeq2YvFs72yIamzF7dEHmpB2JOqlZ5qv4ZzTDX0_IDViV831ocd52FlDMAMMlJh4R16lof-IDj4WhdTp07BjkYkTJEc4xSShR3K-1BdMiM9CkxGMcTkMPF4oj_NQJOPvK_igP5E"/>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+<span>Prestasi</span>
+<span class="h-1 w-1 rounded-full bg-slate-300"></span>
+<span class="text-slate-500">10 Mei 2024</span>
+</div>
+<h3 class="mb-3 text-xl font-bold leading-snug group-hover:text-primary transition-colors">Siswa Baitussalam Raih Medali Emas OSN</h3>
+<p class="mb-6 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                            Alhamdulillah, salah satu santri kami berhasil mengharumkan nama sekolah dengan meraih medali emas pada Olimpiade Sains Nasional tingkat provinsi.
+                        </p>
+<a class="mt-auto flex items-center gap-2 text-sm font-bold text-primary" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 3 -->
+<article class="group flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-shadow">
+<div class="aspect-video w-full overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Books and curriculum documents on a desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPDrMCU4d6xDok0PVKmND6urmlwfx4YcrKNiir27nql0fgqSBY4KK0WxSXnVZn_yLonAq7d902p6XqmoHpAWuLdC5-mU0j3xJqHAnszLU8E_4d7NtfkKog9N19ZWzIC-ugJk0XRG570Vs-H6ewQj97oTLC3EZ15uxePqDxiGxZ83gXiEFN6JCh0oMwSYqUsxzW6tywxoR6U5yHw3VdpTsg8MjdlqGdmVxSGEQl_v1q831hQr2iZ8DMwqjMVrBXrnJRBO9a2BysA4M"/>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+<span>Kurikulum</span>
+<span class="h-1 w-1 rounded-full bg-slate-300"></span>
+<span class="text-slate-500">08 Mei 2024</span>
+</div>
+<h3 class="mb-3 text-xl font-bold leading-snug group-hover:text-primary transition-colors">Penerapan Kurikulum Merdeka 2024</h3>
+<p class="mb-6 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                            Dalam upaya meningkatkan kualitas pendidikan, Baitussalam mulai mengadopsi kurikulum merdeka yang disesuaikan dengan nilai-nilai kepesantrenan.
+                        </p>
+<a class="mt-auto flex items-center gap-2 text-sm font-bold text-primary" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 4 -->
+<article class="group flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-shadow">
+<div class="aspect-video w-full overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Teachers in a professional development workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvjsQgJJAFNC6NTdU2t795kjXfC_ewtF5_jGjZGUKLHPGspuQNf7xMzvJfTE2QnGssV_WlPwVbF4Nk4iY-SLkANfzkrlTgV41739iKbpU16pKijBHw4ds0jDHwgt1lBtm-mhL7WKHph2du6xKwnzv3LEJZpVaNi2MXQBRuClBEA6ddmahSRYYzhgLMiSfHlSe9ckNsNMODQthVznECmuumX5yVZ3eKO29_5JJYEczRZclwSlDXeHCll8fPn3WsAAzXQO9OEtCnzak"/>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+<span>Kegiatan</span>
+<span class="h-1 w-1 rounded-full bg-slate-300"></span>
+<span class="text-slate-500">05 Mei 2024</span>
+</div>
+<h3 class="mb-3 text-xl font-bold leading-snug group-hover:text-primary transition-colors">Workshop Peningkatan Mutu Guru</h3>
+<p class="mb-6 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                            Seluruh asatidz dan asatidzah mengikuti pelatihan intensif mengenai metode pengajaran modern berbasis teknologi informasi.
+                        </p>
+<a class="mt-auto flex items-center gap-2 text-sm font-bold text-primary" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 5 -->
+<article class="group flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-shadow">
+<div class="aspect-video w-full overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Religious lecture in a mosque hall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAnjPY3GYrO-OrMkjiBK9OBk304psjrEas7hcgJw-Kkido0qdBz3OUnc4l_enDzdbHP1WgxyrEUzADhvoDrzZ1lRgxIK6K2utDk5RJRSetGYV2dKGi2BUp8HmFq3SgWfY5O6xzt6kEZ0eMtmQcYZnZ1cN5dEkrNOysUJdmypxNjM03GSMDmGP3FKZaLBuuX2E9ijLv1Cef8z2-y3PBpycyYD1nbEuH2XUvkeZLlao6sk9tA7E6cy5PTt7o12ZbD0n4pM9itOldJJE"/>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+<span>Kegiatan</span>
+<span class="h-1 w-1 rounded-full bg-slate-300"></span>
+<span class="text-slate-500">01 Mei 2024</span>
+</div>
+<h3 class="mb-3 text-xl font-bold leading-snug group-hover:text-primary transition-colors">Kajian Bulanan Bersama Alumni</h3>
+<p class="mb-6 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                            Mempererat ukhuwah antara santri aktif dan alumni melalui program kajian rutin yang membahas tantangan generasi muda muslim.
+                        </p>
+<a class="mt-auto flex items-center gap-2 text-sm font-bold text-primary" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Article 6 -->
+<article class="group flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md transition-shadow">
+<div class="aspect-video w-full overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Students using computers in a laboratory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ8qC2ActyQcce3u4qcbwgzkx9-M0jDjKQj-XyIVLaZG4CFq8c8Cb-WknBheOEvTrwB51rBiECgxXS261dnZKK4q4sH0lL1EjZmx4QEtWHjQgtKjjJssKK6EFtJ6Sc-QhvgZtAYB7gNV8H0YekorWRnA9ajd5_TwGaa0Quj5cBJPlEXzMk10WI-ZGPIhY8lZfSRc7nvBFybQmdX-7Ou68z29JCaLi9mK5ExMDFnviWsSTFmccAlmx1BsUp587OVnhmrhIzj3k2Pno"/>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
+<span>Kurikulum</span>
+<span class="h-1 w-1 rounded-full bg-slate-300"></span>
+<span class="text-slate-500">28 April 2024</span>
+</div>
+<h3 class="mb-3 text-xl font-bold leading-snug group-hover:text-primary transition-colors">Fasilitas Baru Laboratorium Bahasa</h3>
+<p class="mb-6 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                            Baitussalam meresmikan laboratorium bahasa digital terbaru untuk menunjang kemampuan bilingual santri dalam bahasa Arab dan Inggris.
+                        </p>
+<a class="mt-auto flex items-center gap-2 text-sm font-bold text-primary" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<!-- Pagination/Load More -->
+<div class="mt-16 flex justify-center">
+<button class="flex items-center gap-2 rounded-xl bg-primary px-8 py-3 font-bold text-white shadow-lg shadow-primary/30 transition-all hover:scale-105 active:scale-95">
+                    Muat Lebih Banyak
+                    <span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Newsletter Subscription -->
+<section class="mx-auto my-16 w-full max-w-7xl px-6">
+<div class="relative overflow-hidden rounded-3xl bg-primary p-8 md:p-16">
+<div class="relative z-10 flex flex-col items-center text-center">
+<h2 class="text-3xl font-black text-white md:text-4xl">Tetap Terhubung dengan Kami</h2>
+<p class="mt-4 max-w-xl text-lg text-white/80">
+                        Dapatkan berita dan artikel pilihan langsung di email Anda. Jadilah yang pertama tahu tentang kegiatan kami.
+                    </p>
+<form class="mt-10 flex w-full max-w-md flex-col gap-4 sm:flex-row">
+<input class="w-full flex-1 rounded-xl border-none bg-white/10 px-6 py-4 text-white placeholder:text-white/60 focus:ring-2 focus:ring-white/50" placeholder="Alamat email Anda" required="" type="email"/>
+<button class="rounded-xl bg-white px-8 py-4 font-bold text-primary transition-all hover:bg-slate-100" type="submit">Berlangganan</button>
+</form>
+</div>
+<!-- Abstract Decorative Patterns -->
+<div class="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-white/10 blur-3xl"></div>
+<div class="absolute -left-20 -bottom-20 h-64 w-64 rounded-full bg-black/10 blur-3xl"></div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="border-t border-primary/10 bg-white dark:bg-slate-900 px-6 py-12">
+<div class="mx-auto grid max-w-7xl gap-12 md:grid-cols-2 lg:grid-cols-4">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<svg class="size-6" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold tracking-tight">Baitussalam</h2>
+</div>
+<p class="text-sm text-slate-500 leading-relaxed">
+                        Lembaga pendidikan Islam yang berfokus pada pembentukan karakter, penguasaan ilmu pengetahuan, dan pengabdian masyarakat.
+                    </p>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider text-xs">Tautan Cepat</h4>
+<ul class="flex flex-col gap-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Tentang Kami</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Struktur Organisasi</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Visi &amp; Misi</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Kontak</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider text-xs">Program Utama</h4>
+<ul class="flex flex-col gap-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Pendidikan Formal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Tahfidz Qur'an</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Baitussalam Peduli</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Pemberdayaan Ekonomi</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wider text-xs">Kontak</h4>
+<ul class="flex flex-col gap-4 text-sm text-slate-500">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lg">location_on</span>
+                            Jl. Raya Pendidikan No. 123, Jawa Barat
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lg">call</span>
+                            (021) 1234-5678
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lg">mail</span>
+                            info@baitussalam.or.id
+                        </li>
+</ul>
+</div>
+</div>
+<div class="mx-auto mt-16 max-w-7xl border-t border-slate-100 dark:border-slate-800 pt-8 text-center text-xs text-slate-400">
+<p>© 2024 Yayasan Baitussalam. Hak Cipta Dilindungi Undang-Undang.</p>
+</div>
+</footer>
+</div>
+</body></html>

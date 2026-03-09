@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e9966",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#181b17",
+                        "accent-gold": "#d4af37",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <title>Kurikulum - RTSQ - Rumah Tahsin Salman Qurani</title>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-20 items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+                    <span class="material-symbols-outlined text-2xl">mosque</span>
+                </div>
+                <span class="text-xl font-bold tracking-tight text-primary">RTSQ - Rumah Tahsin Salman Qurani</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="program.html">Program</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="kurikulum.html">Kurikulum</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="berita.html">Berita</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="profil.html">Profil</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button onclick="window.location.href='pendaftaran.html'" class="hidden sm:flex items-center justify-center rounded-lg bg-primary px-6 py-2.5 text-sm font-bold text-white hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                    Daftar Sekarang
+                </button>
+                <button class="md:hidden text-slate-900 dark:text-slate-100">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-32">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl font-black leading-[1.1] tracking-tight text-slate-900 dark:text-slate-100 sm:text-5xl lg:text-6xl">
+                    Metode <span class="text-primary">UMMI</span>
+                </h1>
+                <p class="mt-4 text-lg leading-relaxed text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                    Bukan Sekadar Metode, Melainkan Sebuah Sistem Pembelajaran yang Terintegrasi untuk Membangun Karakter Qur'ani yang Kuat.
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Overview -->
+    <section class="py-24 bg-white dark:bg-background-dark/50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">3 Strategi Pendekatan Bahasa Ibu</h2>
+                <p class="mt-4 text-slate-600 dark:text-slate-400">Kurikulum yang seimbang antara ilmu pengetahuan dan pembentukan karakter islami.</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <div class="rounded-2xl bg-primary/5 p-8">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center">
+                                <span class="material-symbols-outlined">school</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">Direct Method (Langsung)</h3>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                            Baca langsung tanpa dieja/diurai atau tidak banyak penjelasan. Atau dengan kata lain learning by doing, belajar dengan melakukan secara langsung.
+                        </p>
+                    </div>
+                    <div class="rounded-2xl bg-primary/5 p-8">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center">
+                                <span class="material-symbols-outlined">menu_book</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">Repetition (Diulang-Ulang)</h3>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                            Bacaan Al Quran akan semakin kelihatan keindahan, kekuatan, dan kemudahannya ketika kita mengulang-ulang ayat atau surat dalam Al-Qur'an. Begitu pula seorang ibu dalam mengajarkan bahasa kepada anaknya. Kekuatan, keindahan, dan kemudahannya juga dengan mengulang-ulang kata atau kalimat dalam situasi dan kondisi yang berbeda-beda.
+                        </p>
+                    </div>
+                     <div class="rounded-2xl bg-primary/5 p-8">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center">
+                                <span class="material-symbols-outlined">menu_book</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">Affection (Kasih Sayang Yang Tulus)</h3>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                            Kekuatan cinta, kasih sayang yang tulus, dan kesabaran seorang ibu dalam mendidik anak adalah kunci kesuksesannya. Demikian juga seorang guru yang mengajar Al Quran jika ingin sukses hendaknya meneladani seorang ibu agar guru juga dapat meyentuh hati siswa mereka.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl">
+                        <div class="h-full w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPDrMCU4d6xDok0PVKmND6urmlwfx4YcrKNiir27nql0fgqSBY4KK0WxSXnVZn_yLonAq7d902p6XqmoHpAWuLdC5-mU0j3xJqHAnszLU8E_4d7NtfkKog9N19ZWzIC-ugJk0XRG570Vs-H6ewQj97oTLC3EZ15uxePqDxiGxZ83gXiEFN6JCh0oMwSYqUsxzW6tywxoR6U5yHw3VdpTsg8MjdlqGdmVxSGEQl_v1q831hQr2iZ8DMwqjMVrBXrnJRBO9a2BysA4M");'></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Approach -->
+    <section class="py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">Kekuatan Mutu Metode Ummi</h2>
+                <p class="mt-4 text-slate-600 dark:text-slate-400">Metode Ummi tidak hanya mengandalkan kekuatan buku yang digunakan anak dalam belajar Al-Qur’an tetapi lebih pada 3 kekuatan utama.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="h-16 w-16 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center text-2xl">
+                        <span class="material-symbols-outlined">group_work</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Metode Yang Baik</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">Pembelajaran berfokus pada siswa dengan diskusi dan proyek kolaboratif.</p>
+                </div>
+                <div class="text-center">
+                    <div class="h-16 w-16 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center text-2xl">
+                        <span class="material-symbols-outlined">devices</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Guru Yang Bermutu</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">Penggunaan teknologi digital untuk meningkatkan efektivitas pembelajaran.</p>
+                </div>
+                <div class="text-center">
+                    <div class="h-16 w-16 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center text-2xl">
+                        <span class="material-symbols-outlined">emoji_people</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Sistem Yang Kokoh</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">Pembentukan akhlakul karimah melalui pengalaman langsung dan contoh teladan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assessment -->
+    <section class="py-24 bg-primary/5">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">Sistem Penilaian</h2>
+                <p class="mt-4 text-slate-600 dark:text-slate-400">Penilaian komprehensif untuk mengukur kemajuan siswa secara holistik.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm">
+                    <h3 class="text-xl font-bold mb-4">Penilaian Akademik</h3>
+                    <ul class="space-y-3 text-slate-600 dark:text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-0.5">grade</span>
+                            Ujian tengah semester dan akhir semester
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-0.5">assignment</span>
+                            Tugas harian dan proyek
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-0.5">quiz</span>
+                            Kuis dan ulangan harian
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm">
+                    <h3 class="text-xl font-bold mb-4">Penilaian Non-Akademik</h3>
+                    <ul class="space-y-3 text-slate-600 dark:text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-0.5">mosque</span>
+                            Kedisiplinan ibadah dan akhlak
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-0.5">groups</span>
+                            Partisipasi dalam kegiatan sosial
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-0.5">sports_soccer</span>
+                            Prestasi ekstrakurikuler
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 bg-primary text-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-4">Pelajari Lebih Lanjut</h2>
+            <p class="text-lg mb-8 opacity-90">Dapatkan informasi detail tentang kurikulum dan metode pembelajaran kami.</p>
+            <button onclick="window.location.href='pendaftaran.html'" class="inline-flex items-center justify-center rounded-xl bg-white text-primary px-8 py-3 text-lg font-bold hover:bg-gray-100 transition-all">
+                Hubungi Kami
+            </button>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-900 text-white py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+                        <span class="material-symbols-outlined text-2xl">mosque</span>
+                    </div>
+                    <span class="text-xl font-bold">RTSQ</span>
+                </div>
+                <p class="text-slate-400">Membentuk generasi Qur'ani yang unggul dan berkarakter.</p>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Program</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li><a href="program.html" class="hover:text-white transition-colors">SD Islam</a></li>
+                    <li><a href="program.html" class="hover:text-white transition-colors">SMP Islam</a></li>
+                    <li><a href="program.html" class="hover:text-white transition-colors">SMA Islam</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Informasi</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li><a href="kurikulum.html" class="hover:text-white transition-colors">Kurikulum</a></li>
+                    <li><a href="berita.html" class="hover:text-white transition-colors">Berita</a></li>
+                    <li><a href="profil.html" class="hover:text-white transition-colors">Profil</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold mb-4">Kontak</h3>
+                <p class="text-slate-400 mb-2">Jl. Pendidikan No. 123</p>
+                <p class="text-slate-400 mb-2">Jakarta, Indonesia</p>
+                <p class="text-slate-400">info@rtsq.sch.id</p>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 mt-8 pt-8 text-center text-slate-400">
+            <p>&copy; 2024 RTSQ - Rumah Tahsin Salman Qurani. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
